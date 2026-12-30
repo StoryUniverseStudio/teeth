@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "schema": 1,
+  "name": "teeth",
+  "title": "Teeth",
+  "description": "Upper and lower human teeth and gums for Blender, which follow the shape of the mouth and jaw.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/teeth",
+  "tags": ["anatomy", "character", "gum", "human", "mouth", "tooth"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "sources": [
+    {
+      "title": "MakeHuman system assets, teeth",
+      "author": "Data Collection AB, Joel Palmius and Jonas Hauquier",
+      "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+      "license": "CC0-1.0"
+    }
+  ],
+  "interface": {
+    "offers": [
+      {
+        "name": "Teeth",
+        "kind": "node_group",
+        "file": "Teeth.blend",
+        "settings": [
+          {"name": "Body", "type": "object", "description": "The Human body to sit on"},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          },
+          {
+            "name": "Crooked",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.5,
+            "min": 0.0,
+            "max": 3.0,
+            "description": "Small shifts of each tooth"
+          },
+          {
+            "name": "Smoothness",
+            "type": "integer",
+            "default": 2,
+            "min": 0,
+            "max": 4,
+            "description": "At most 1 at Standard and 0 at Background"
+          }
+        ],
+        "slots": ["Enamel", "Gum"]
+      },
+      {"name": "Teeth", "kind": "object", "file": "Teeth.blend"}
+    ]
+  }
+}
