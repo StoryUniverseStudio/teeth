@@ -1,10 +1,11 @@
 # Teeth
 
-Upper and lower human teeth and gums for Blender, which follow the shape of the mouth and jaw.
+Upper and lower human teeth and gums for Blender, with milk teeth for children, which follow the shape of the mouth and jaw.
 
 ![Two rows of teeth with gums](images/preview.jpg)
 
 - **Two full rows** with gums
+- **Milk teeth** fall out and adult teeth come in, one by one
 - **Follows the skull and the jaw,** so the lower row opens with the mouth
 - **Crooked** moves each tooth a little
 - **CC0:** free for anything, with no credit needed
@@ -12,6 +13,10 @@ Upper and lower human teeth and gums for Blender, which follow the shape of the 
 ## How to use it
 
 Append the **Teeth** object from `Teeth.blend`, and choose your body under Body. It sits on [Human body](https://github.com/StoryUniverseStudio/human-body) and does nothing without one.
+
+For anyone under 12, append the **Milk teeth** object from `Milk teeth.blend` as well, and add the **Teeth** node group to it. Give both the same Body, Age and Crooked.
+
+![The same mouth at 3, 7, 9 and 14](images/ages.jpg)
 
 Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. It's one part of [Human head](https://github.com/StoryUniverseStudio/human-head), which puts them all together.
 
@@ -21,6 +26,7 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. 
 |---|---|---|
 | Body | The Human body to sit on |  |
 | Detail | Hero for close-ups, Standard for a few metres away, Background for filling a scene | Hero, Standard, Background |
+| Age | In years. Teeth come in and fall out at the usual ages | 2 to 100 |
 | Crooked | Small shifts of each tooth | 0 to 3 |
 | Smoothness | At most 1 at Standard and 0 at Background | 0 to 4 |
 
@@ -29,10 +35,11 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. 
 ## Limits
 
 - With the jaw wide open, the back teeth touch the inside of the cheeks by up to about 1 mm. It can't be seen.
+- The ages for each tooth are our own estimates of the usual ones.
 
 ## Where it comes from
 
-The mesh is MakeHuman's CC0 teeth, refitted, with the upper row moved to overlap the lower as real teeth do.
+The mesh is MakeHuman's CC0 teeth, refitted, with the upper row moved to overlap the lower as real teeth do. The milk teeth are the same teeth, made smaller.
 
 No credit is required, but they deserve it:
 
@@ -60,4 +67,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** adds Age and a second file of milk teeth. Nothing changes from 18 up
 - **1.0.0:** first version

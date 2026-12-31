@@ -1,6 +1,6 @@
 # Teeth: notes for AI agents
 
-Upper and lower human teeth and gums for Blender, which follow the shape of the mouth and jaw. `README.md` explains it to people.
+Upper and lower human teeth and gums for Blender, with milk teeth for children, which follow the shape of the mouth and jaw. `README.md` explains it to people.
 
 **Read the [shared guide](https://github.com/StoryUniverseStudio/asset-format/blob/main/AGENT_GUIDE.md) first.** It covers getting, linking, changing and releasing any of our assets. This file covers only what is special about this one.
 
@@ -9,6 +9,7 @@ Upper and lower human teeth and gums for Blender, which follow the shape of the 
 | File | What it is |
 |---|---|
 | `Teeth.blend` | The node group `Teeth`. **This is the master** |
+| `Milk teeth.blend` | The milk teeth object, with no modifier. Put the `Teeth` node group on it |
 | `asset.json` | The version, every setting with its limits, and what it needs |
 
 ## Use it from Python
@@ -42,6 +43,7 @@ put(obj, group, Body=body, Detail="Standard")
 
 - **The mesh is stored on the object,** so load the object as well as the node group.
 - **Attributes:** `tooth` numbers each tooth and is 0 on the gums, `with jaw` says what moves with the jaw, and `tip` runs to the biting edge.
+- **Age:** the attributes `comes` and `goes` give the ages when each tooth comes in and falls out. Above about 11 the milk teeth are gone.
 - **Materials:** `Enamel` and `Gum`, from [Mouth tissue](https://github.com/StoryUniverseStudio/mouth-tissue).
 
 ## Change it

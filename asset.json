@@ -3,12 +3,12 @@
   "schema": 1,
   "name": "teeth",
   "title": "Teeth",
-  "description": "Upper and lower human teeth and gums for Blender, which follow the shape of the mouth and jaw.",
-  "version": "1.0.0",
+  "description": "Upper and lower human teeth and gums for Blender, with milk teeth for children, which follow the shape of the mouth and jaw.",
+  "version": "1.1.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/teeth",
-  "tags": ["anatomy", "character", "gum", "human", "mouth", "tooth"],
+  "tags": ["anatomy", "character", "child", "gum", "human", "mouth", "tooth"],
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
   "sources": [
@@ -44,6 +44,14 @@
             "description": "Small shifts of each tooth"
           },
           {
+            "name": "Age",
+            "type": "number",
+            "default": 30.0,
+            "min": 2.0,
+            "max": 100.0,
+            "description": "In years. Teeth come in and fall out at the usual ages. Above 18 it changes nothing"
+          },
+          {
             "name": "Smoothness",
             "type": "integer",
             "default": 2,
@@ -54,7 +62,8 @@
         ],
         "slots": ["Enamel", "Gum"]
       },
-      {"name": "Teeth", "kind": "object", "file": "Teeth.blend"}
+      {"name": "Teeth", "kind": "object", "file": "Teeth.blend"},
+      {"name": "Milk teeth", "kind": "object", "file": "Milk teeth.blend"}
     ]
   }
 }
