@@ -5,6 +5,7 @@ Upper and lower human teeth and gums for Blender, with milk teeth for children, 
 ![Two rows of teeth with gums](images/preview.jpg)
 
 - **Two full rows** with gums
+- **Bare gums** at birth, with the first milk teeth from about seven months
 - **Milk teeth** fall out and adult teeth come in, one by one
 - **Follows the skull and the jaw,** so the lower row opens with the mouth
 - **Crooked** moves each tooth a little
@@ -26,7 +27,7 @@ Made and tested in Blender 5.3 with Cycles. Older versions haven't been tested. 
 |---|---|---|
 | Body | The Human body to sit on |  |
 | Detail | Hero for close-ups, Standard for a few metres away, Background for filling a scene | Hero, Standard, Background |
-| Age | In years. Teeth come in and fall out at the usual ages | 2 to 100 |
+| Age | In years. Teeth come in and fall out at the usual ages | 0 to 100 |
 | Crooked | Small shifts of each tooth | 0 to 3 |
 | Smoothness | At most 1 at Standard and 0 at Background | 0 to 4 |
 
@@ -67,5 +68,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.2.0:** Age now starts at birth, with bare gums. Nothing changes from 2 up
 - **1.1.0:** adds Age and a second file of milk teeth. Nothing changes from 18 up
 - **1.0.0:** first version

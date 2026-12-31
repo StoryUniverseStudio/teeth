@@ -43,7 +43,7 @@ put(obj, group, Body=body, Detail="Standard")
 
 - **The mesh is stored on the object,** so load the object as well as the node group.
 - **Attributes:** `tooth` numbers each tooth and is 0 on the gums, `with jaw` says what moves with the jaw, and `tip` runs to the biting edge.
-- **Age:** the attributes `comes` and `goes` give the ages when each tooth comes in and falls out. Above about 11 the milk teeth are gone.
+- **Age:** the attributes `comes` and `goes` give the ages when each tooth comes in and falls out. Above about 11 the milk teeth are gone. Below about seven months there are only gums, so the result has no `tooth` values above 0.
 - **Materials:** `Enamel` and `Gum`, from [Mouth tissue](https://github.com/StoryUniverseStudio/mouth-tissue).
 
 ## Change it
