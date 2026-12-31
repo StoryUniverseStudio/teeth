@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "teeth",
   "title": "Teeth",
   "description": "Upper and lower human teeth and gums for Blender, with milk teeth for children, which follow the shape of the mouth and jaw.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/teeth",

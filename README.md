@@ -68,6 +68,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.2.1:** updated to the newest asset format. The Blender file is the same. The script that makes it is now in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring)
 - **1.2.0:** Age now starts at birth, with bare gums. Nothing changes from 2 up
 - **1.1.0:** adds Age and a second file of milk teeth. Nothing changes from 18 up
 - **1.0.0:** first version
